@@ -1,5 +1,7 @@
 # Three.js Field Grass
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white)](https://instruktlabs.com/discord)
+
 Interactive TSL grass for Three.js games: deterministic scatter, painterly wind,
 and responsive body wakes through one WebGPU/WebGL2 material path.
 
